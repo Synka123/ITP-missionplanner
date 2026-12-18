@@ -1,0 +1,17 @@
+{
+    "Venus": {
+        "radius_au": 0.723332,
+        "period_days": 224.701,
+        "longitude_j2000_deg": 181.980
+    },
+    "Earth": {
+        "radius_au": 1.000000,
+        "period_days": 365.256,
+        "longitude_j2000_deg": 100.464
+    },
+    "Mars": {
+        "radius_au": 1.523679,
+        "period_days": 686.980,
+        "longitude_j2000_deg": 355.453
+    }
+}
